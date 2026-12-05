@@ -1,6 +1,6 @@
 # An Efficient High Speed Wallace Tree Multiplier
 
-Verilog-2001 implementation and FPGA evaluation of an **8×8 unsigned high-speed Wallace tree multiplier**, comparing a **conventional 3:2 carry-save + ripple-carry adder** baseline against a **proposed 5:2 / 4:2 compressor + carry-select adder** architecture (based on N. Sureka et al., *"An Efficient High Speed Wallace Tree Multiplier"*).
+Verilog-2001 implementation and FPGA evaluation of an **8×8 unsigned high-speed Wallace tree multiplier**, comparing a **conventional 3:2 carry-save + ripple-carry adder** baseline against a **proposed 5:2 / 4:2 compressor + carry-select adder** architecture.
 
 ---
 
