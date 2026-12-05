@@ -1,8 +1,7 @@
 //============================================================================
 // proposed.v   (PROPOSED architecture)
 //
-// 8x8 unsigned Wallace tree multiplier (combinational), based on:
-//   N. Sureka et al., "An Efficient High Speed Wallace Tree Multiplier"
+// 8x8 unsigned Wallace tree multiplier (combinational):
 //
 //   1) AND array                      -> 64 partial-product bits
 //   2) Stage 1: 5:2 compressors (+ a few full/half adders and one 4:2)
